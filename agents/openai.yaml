@@ -1,0 +1,4 @@
+interface:
+  display_name: "Parse Schematic PDF"
+  short_description: "将原理图 PDF 解析成中文板卡简报。"
+  default_prompt: "Use $parse-schematic-pdf to analyze this schematic PDF into a Chinese LLM-ready board brief."
